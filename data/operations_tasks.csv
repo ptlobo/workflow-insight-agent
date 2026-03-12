@@ -1,0 +1,21 @@
+﻿Date,Team,Task,Owner,Status,Priority,Hours,Notes
+01/03/26,Operations,Vendor Payment Reconciliation,Asha,Completed,High,5,All invoices matched
+01/03/26,Operations,Bank Statement Review,Rohan,Completed,Medium,3,No discrepancies found
+01/03/26,Sales,Lead Follow-up Campaign,Neha,Pending,High,4,Waiting for contact confirmation
+02/03/26,Operations,Policy Document Verification,Arjun,Delayed,High,6,Customer documents incomplete
+02/03/26,Support,Customer Ticket Review,Priya,Completed,Medium,2,All tickets resolved
+02/03/26,Support,Refund Processing,Sameer,Pending,High,5,Awaiting finance approval
+03/03/26,Sales,Weekly Lead Qualification,Neha,Completed,Medium,4,25 leads processed
+03/03/26,Operations,Claims File Audit,Asha,Delayed,High,7,Missing documentation
+03/03/26,IT,System Backup Verification,Rahul,Completed,Low,1,Backup successful
+04/03/26,Support,Customer Escalation Review,Priya,Delayed,High,4,Escalation unresolved
+04/03/26,Sales,Proposal Preparation,Neha,Pending,Medium,6,Awaiting pricing approval
+04/03/26,Operations,Vendor Contract Update,Arjun,Completed,Low,2,Contract signed
+05/03/26,IT,Database Health Check,Rahul,Completed,Low,2,No issues detected
+05/03/26,Support,Refund Follow-up,Sameer,Pending,Medium,3,Waiting customer response
+05/03/26,Operations,Compliance Documentation,Asha,Completed,High,5,Submitted to regulator
+06/03/26,Sales,Lead Data Cleanup,Neha,Completed,Low,3,Removed duplicate entries
+06/03/26,Operations,Claims Processing Batch,Arjun,Delayed,High,8,System slowdowns observed
+06/03/26,Support,Customer Satisfaction Survey,Priya,Completed,Low,2,Survey sent
+07/03/26,IT,Server Log Review,Rahul,Completed,Low,2,Logs normal
+07/03/26,Operations,Quarterly Audit Prep,Asha,Pending,High,6,Preparing documentation
